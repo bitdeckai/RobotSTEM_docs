@@ -20,7 +20,7 @@ Windows 安装包
 
 .. code-block:: text
 
-   2cbd8451a9db1545a6337d8a146855c310bb1970c5239c2bb75588fd63f746e2
+   73b36ab7212131c5ec37684ef7abd6facd6038b9b76abc0c22f14ec29f504922
 
 Windows 安装包未签名。下载后可先使用系统提供的校验工具核对 SHA-256，
 再按安装向导操作。
