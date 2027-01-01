@@ -54,6 +54,13 @@ RobotSTEM 提供教室、家庭、停车场等离线教学场景。
 * Lighthouse 或 UWB 定位设置；
 * 多 Radio 和多飞行器集群。
 
+.. figure:: _static/robotstem-ai-deck-v1.1-white.png
+   :alt: RobotSTEM AI Deck V1.1 硬件照片
+   :align: center
+   :width: 70%
+
+   AI Deck V1.1 与扬声器示意照片；实际安装和接线以实物与官方资料为准。
+
 软件中选择扩展模块不等于实际已安装。
 更换 Deck 前应断电、核对方向和官方兼容性。
 

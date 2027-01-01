@@ -24,6 +24,7 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 
    overview
    get-started
+   release
    platform
    settings
 
