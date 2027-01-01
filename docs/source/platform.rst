@@ -1,5 +1,5 @@
-平台通用功能
-============
+RobotSTEM 平台通用功能
+======================
 
 .. figure:: _static/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 平台通用界面
@@ -42,12 +42,12 @@ RobotSTEM Chat 提供：
 * 用户确认后的工程修改流程；
 * API 密钥的系统安全存储。
 
-.. figure:: _static/pinmap.gif
-   :alt: RobotSTEM 工具界面示例
+.. figure:: _static/robotstem-ai-v1.0.0.png
+   :alt: RobotSTEM AI 编程与对话界面
    :align: center
    :width: 100%
 
-   AI、ASR、IM 等平台功能与具体机器工具可以分开展示和配置。
+   RobotSTEM Chat 提供模型设置、对话输入、语音输入、工具和技能入口。
 
 ASR 语音输入
 ------------
@@ -60,6 +60,13 @@ ASR 是独立于 AI 模型设置的功能：
 * 停止后生成可编辑预览；
 * 必须手动放入聊天输入框和手动发送；
 * 离线模型识别不会上传录音，不会自动触发设备动作。
+
+.. figure:: _static/robotstem-asr-v1.0.0.png
+   :alt: RobotSTEM ASR 语音设置界面
+   :align: center
+   :width: 100%
+
+   ASR 独立设置云端识别、离线识别、识别语言、服务商和模型参数。
 
 IM 即时通信
 -----------
@@ -74,3 +81,10 @@ IM 支持微信、QQ、飞书和 Telegram 配置。
 * 真机飞行不由消息平台直接触发；
 * 远程积木修改、保存和撤销需要桌面确认；
 * 停止网关后应撤销临时权限。
+
+.. figure:: _static/robotstem-im-v1.0.0.png
+   :alt: RobotSTEM IM 即时通信设置界面
+   :align: center
+   :width: 100%
+
+   微信、QQ、飞书和 Telegram 分别配置，并保留本地确认和发送者白名单。

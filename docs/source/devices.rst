@@ -1,5 +1,5 @@
-机器与设备目录
-==============
+RobotSTEM 机器与设备目录
+========================
 
 .. figure:: _static/connections.gif
    :alt: 多机器设备拓扑示意

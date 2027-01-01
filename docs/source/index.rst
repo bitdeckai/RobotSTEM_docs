@@ -20,7 +20,7 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 
 .. toctree::
    :maxdepth: 2
-   :caption: 平台
+   :caption: RobotSTEM 平台
 
    overview
    get-started
@@ -29,7 +29,7 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 
 .. toctree::
    :maxdepth: 2
-   :caption: 已接入机器
+   :caption: RobotSTEM 已接入机器
 
    devices
    crazyflie
@@ -38,7 +38,7 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 
 .. toctree::
    :maxdepth: 2
-   :caption: 开发与帮助
+   :caption: RobotSTEM 开发与帮助
 
    development
    faq
