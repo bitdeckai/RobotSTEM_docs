@@ -2,20 +2,18 @@
 
 # -- Project information
 
-project = 'Lumache'
-copyright = '2021, Graziella'
-author = 'Graziella'
+project = 'RobotSTEM'
+copyright = '2027, bitdeckai'
+author = 'bitdeckai'
 
-release = '0.1'
-version = '0.1.0'
+release = '0.2'
+version = '0.2'
 
 # -- General configuration
 
 extensions = [
     'sphinx.ext.duration',
     'sphinx.ext.doctest',
-    'sphinx.ext.autodoc',
-    'sphinx.ext.autosummary',
     'sphinx.ext.intersphinx',
 ]
 
@@ -26,10 +24,19 @@ intersphinx_mapping = {
 intersphinx_disabled_domains = ['std']
 
 templates_path = ['_templates']
+html_static_path = ['_static']
+html_logo = '_static/robotstem.svg'
+html_favicon = '_static/robotstem.svg'
+language = 'zh_CN'
 
 # -- Options for HTML output
 
 html_theme = 'sphinx_rtd_theme'
+html_theme_options = {
+    'logo_only': False,
+    'navigation_depth': 4,
+    'collapse_navigation': False,
+}
 
 # -- Options for EPUB output
 epub_show_urls = 'footnote'
