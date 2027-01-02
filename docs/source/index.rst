@@ -20,26 +20,36 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 
 .. toctree::
    :maxdepth: 2
-   :caption: RobotSTEM 平台
+   :caption: RobotSTEM 通用功能
 
    overview
    get-started
-   release
-   platform
    settings
+   platform-project
+   platform-ai
+   platform-asr
+   platform-im
 
 .. toctree::
    :maxdepth: 2
-   :caption: RobotSTEM 已接入机器
+   :caption: RobotSTEM 平台功能
 
    devices
    crazyflie
+   crazyflie-quick-start
+   crazyflie-decks
+   crazyflie-swarm
+   crazyflie-simulator
+   crazyflie-config
    crazyflie-tools
-   safety
+   crazyflie-examples
+   future-platforms
 
 .. toctree::
    :maxdepth: 2
-   :caption: RobotSTEM 开发与帮助
+   :caption: 下载与开发
 
+   release
+   safety
    development
    faq
