@@ -14,7 +14,7 @@ Crazyflie 是 RobotSTEM 接入的第一个机器。
 8. 实测录屏；
 9. 安全说明。
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM v1.0.0 Crazyflie 案例界面
    :align: center
    :width: 100%
@@ -44,10 +44,10 @@ Crazyflie 的运动积木包括连接、起飞、悬停、移动、转向、降�
 详细功能
 --------
 
-* :doc:`crazyflie-quick-start`
-* :doc:`crazyflie-decks`
-* :doc:`crazyflie-swarm`
-* :doc:`crazyflie-simulator`
-* :doc:`crazyflie-config`
-* :doc:`crazyflie-tools`
-* :doc:`crazyflie-examples`
+* :doc:`quick-start`
+* :doc:`decks`
+* :doc:`swarm`
+* :doc:`simulator`
+* :doc:`config`
+* :doc:`tools`
+* :doc:`examples`

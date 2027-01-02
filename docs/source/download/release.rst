@@ -9,7 +9,7 @@ Windows 安装包
 .. only:: html
 
    `下载 RobotSTEM v1.0.0 Windows x64 中文版（约 193 MB）
-   <_static/downloads/RobotSTEM-Setup-1.0.0-x64.exe>`_
+   <../../_static/downloads/RobotSTEM-Setup-1.0.0-x64.exe>`_
 
 * 平台：Windows x64
 * 版本：1.0.0

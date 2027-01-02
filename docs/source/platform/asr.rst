@@ -14,7 +14,7 @@ ASR 支持：
 * 麦克风录音预览；
 * 离线模型缓存和下载状态。
 
-.. figure:: _static/robotstem-asr-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-asr-v1.0.0.png
    :alt: RobotSTEM ASR 语音设置界面
    :align: center
    :width: 100%

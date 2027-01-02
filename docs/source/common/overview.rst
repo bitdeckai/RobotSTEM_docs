@@ -3,7 +3,7 @@ RobotSTEM 平台概览
 
 RobotSTEM 由“平台能力”和“机器适配”组成。
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 当前 Crazyflie 案例界面
    :align: center
    :width: 100%

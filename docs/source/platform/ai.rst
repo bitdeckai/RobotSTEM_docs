@@ -17,7 +17,7 @@ AI 支持厂商预设、基础配置和高级选项。
 * 超时、上下文和输出限制；
 * 是否允许工具执行和工程修改。
 
-.. figure:: _static/robotstem-ai-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-ai-v1.0.0.png
    :alt: RobotSTEM AI 编程与对话界面
    :align: center
    :width: 100%

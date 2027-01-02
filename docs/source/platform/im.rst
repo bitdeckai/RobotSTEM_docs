@@ -11,7 +11,7 @@ IM 是平台通用的消息平台配置功能，可复用已配置的 AI 模型�
 * 飞书；
 * Telegram。
 
-.. figure:: _static/robotstem-im-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-im-v1.0.0.png
    :alt: RobotSTEM IM 即时通信设置界面
    :align: center
    :width: 100%

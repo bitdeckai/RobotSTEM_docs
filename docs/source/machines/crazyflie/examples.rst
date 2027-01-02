@@ -9,7 +9,7 @@ Crazyflie 实测示例
 .. raw:: html
 
    <video controls preload="metadata" style="width:100%;max-width:960px;border-radius:6px;">
-     <source src="_static/crazyflie-videos/RobotSTEM_Crazyflie2.1飞行器_上电自检.mp4" type="video/mp4">
+     <source src="../../_static/videos/crazyflie/RobotSTEM_Crazyflie2.1飞行器_上电自检.mp4" type="video/mp4">
    </video>
 
 光流定位悬停
@@ -18,7 +18,7 @@ Crazyflie 实测示例
 .. raw:: html
 
    <video controls preload="metadata" style="width:100%;max-width:960px;border-radius:6px;">
-     <source src="_static/crazyflie-videos/RobotSTEM_Crazyflie2.1飞行器_光流定位_悬停.mp4" type="video/mp4">
+     <source src="../../_static/videos/crazyflie/RobotSTEM_Crazyflie2.1飞行器_光流定位_悬停.mp4" type="video/mp4">
    </video>
 
 光流定位前后移动
@@ -27,7 +27,7 @@ Crazyflie 实测示例
 .. raw:: html
 
    <video controls preload="metadata" style="width:100%;max-width:960px;border-radius:6px;">
-     <source src="_static/crazyflie-videos/RobotSTEM_Crazyflie2.1飞行器_光流定位_前后移动.mp4" type="video/mp4">
+     <source src="../../_static/videos/crazyflie/RobotSTEM_Crazyflie2.1飞行器_光流定位_前后移动.mp4" type="video/mp4">
    </video>
 
 光流定位方形航线
@@ -36,7 +36,7 @@ Crazyflie 实测示例
 .. raw:: html
 
    <video controls preload="metadata" style="width:100%;max-width:960px;border-radius:6px;">
-     <source src="_static/crazyflie-videos/RobotSTEM_Crazyflie2.1飞行器_光流定位_方形航线.mp4" type="video/mp4">
+     <source src="../../_static/videos/crazyflie/RobotSTEM_Crazyflie2.1飞行器_光流定位_方形航线.mp4" type="video/mp4">
    </video>
 
 AI 生成集群积木
@@ -45,7 +45,7 @@ AI 生成集群积木
 .. raw:: html
 
    <video controls preload="metadata" style="width:100%;max-width:960px;border-radius:6px;">
-     <source src="_static/crazyflie-videos/RobotSTEM_AI生成集群积木.mp4" type="video/mp4">
+     <source src="../../_static/videos/crazyflie/RobotSTEM_AI生成集群积木.mp4" type="video/mp4">
    </video>
 
 录屏用于展示当时的软件界面和实测过程，不替代飞行前检查、

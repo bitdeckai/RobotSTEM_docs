@@ -6,7 +6,7 @@ RobotSTEM Crazyflie 工具与工具栏
 
 “引脚图”是 Crazyflie 2.1 接口参考，不是自动接线或硬件检测工具。
 
-.. figure:: _static/pinmap.gif
+.. figure:: ../../_static/machines/crazyflie/pinmap.gif
    :alt: Crazyflie 引脚图界面动图
    :align: center
    :width: 100%
@@ -29,7 +29,7 @@ RobotSTEM Crazyflie 工具与工具栏
 
 三维连接图用于演示电脑、Crazyradio、USB/蓝牙手柄和多架飞行器之间的关系。
 
-.. figure:: _static/connections.gif
+.. figure:: ../../_static/machines/crazyflie/connections.gif
    :alt: Crazyflie 三维连接图界面动图
    :align: center
    :width: 100%
@@ -43,7 +43,7 @@ RobotSTEM Crazyflie 工具与工具栏
 
 三维安装图可查看各架飞行器的 Deck 层序和上下安装位置。
 
-.. figure:: _static/decks.gif
+.. figure:: ../../_static/machines/crazyflie/decks.gif
    :alt: Crazyflie 三维 Deck 安装图动图
    :align: center
    :width: 100%
@@ -68,7 +68,7 @@ RobotSTEM Crazyflie 工具与工具栏
 项目工具栏
 ----------
 
-.. figure:: _static/robotstem-project-toolbar-v1.0.0.png
+.. figure:: ../../_static/machines/crazyflie/project-toolbar.png
    :alt: RobotSTEM 工程工具栏
    :align: center
    :width: 100%

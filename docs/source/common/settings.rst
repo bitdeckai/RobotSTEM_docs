@@ -1,7 +1,7 @@
 RobotSTEM 设置与语言
 ====================
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 软件界面
    :align: center
    :width: 100%

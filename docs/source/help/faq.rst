@@ -1,7 +1,7 @@
 RobotSTEM 常见问题
 ==================
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 日志、输出和三维场景界面
    :align: center
    :width: 100%

@@ -5,7 +5,7 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
 它把积木编程、代码编辑、三维模拟、AI 辅助、语音输入、消息平台、
 工程管理和设备交互放在一个应用中。
 
-.. image:: _static/robotstem-crazyflie-v1.0.0.png
+.. image:: _static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 首个机器案例：Crazyflie
    :width: 100%
 
@@ -22,34 +22,35 @@ RobotSTEM 是面向开源机器与物理世界的 AI 编程桌面平台。
    :maxdepth: 2
    :caption: RobotSTEM 通用功能
 
-   overview
-   get-started
-   settings
-   platform-project
-   platform-ai
-   platform-asr
-   platform-im
+   common/overview
+   common/get-started
+   common/settings
+   platform/project
+   platform/ai
+   platform/asr
+   platform/im
 
 .. toctree::
    :maxdepth: 2
    :caption: RobotSTEM 平台功能
 
-   devices
-   crazyflie
-   crazyflie-quick-start
-   crazyflie-decks
-   crazyflie-swarm
-   crazyflie-simulator
-   crazyflie-config
-   crazyflie-tools
-   crazyflie-examples
-   future-platforms
+   machines/index
+   machines/crazyflie/index
+   machines/crazyflie/quick-start
+   machines/crazyflie/decks
+   machines/crazyflie/swarm
+   machines/crazyflie/simulator
+   machines/crazyflie/config
+   machines/crazyflie/tools
+   machines/crazyflie/examples
+   machines/future-platforms
 
 .. toctree::
    :maxdepth: 2
    :caption: 下载与开发
 
-   release
-   safety
-   development
-   faq
+   download/release
+   help/safety
+   help/development
+   help/faq
+   help/structure

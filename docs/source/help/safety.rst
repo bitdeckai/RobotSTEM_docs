@@ -1,7 +1,7 @@
 RobotSTEM 安全与真机测试
 ========================
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM v1.0.0 真机运行状态界面
    :align: center
    :width: 100%

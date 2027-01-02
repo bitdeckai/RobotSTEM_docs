@@ -3,7 +3,7 @@ Crazyflie 飞行器配置
 
 飞行器配置入口位于顶部机型下拉菜单中。
 
-.. figure:: _static/robotstem-crazyflie-config-v1.0.0.png
+.. figure:: ../../_static/machines/crazyflie/config-menu.png
    :alt: RobotSTEM Crazyflie 飞行器配置菜单
    :align: center
    :width: 100%

@@ -25,8 +25,8 @@ intersphinx_disabled_domains = ['std']
 
 templates_path = ['_templates']
 html_static_path = ['_static']
-html_logo = '_static/robotstem.svg'
-html_favicon = '_static/robotstem.svg'
+html_logo = '_static/shared/robotstem.svg'
+html_favicon = '_static/shared/robotstem.svg'
 language = 'zh_CN'
 
 # -- Options for HTML output

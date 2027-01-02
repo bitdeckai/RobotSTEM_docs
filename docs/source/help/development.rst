@@ -1,7 +1,7 @@
 RobotSTEM 开发与构建
 ====================
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 桌面应用开发界面
    :align: center
    :width: 100%

@@ -1,7 +1,7 @@
 Crazyflie Deck 与定位扩展
 =========================
 
-.. figure:: _static/robotstem-crazyflie-decks-v1.0.0.png
+.. figure:: ../../_static/machines/crazyflie/decks-category.png
    :alt: Crazyflie Deck 分类和积木面板
    :align: center
    :width: 100%
@@ -48,7 +48,7 @@ AI Deck
 AI Deck 可打开相机画面和触发视觉或手势识别。
 识别结果必须人工确认，不能在无人看护时直接控制飞行器。
 
-.. figure:: _static/robotstem-ai-deck-v1.1-white.png
+.. figure:: ../../_static/machines/crazyflie/ai-deck-v1.1.png
    :alt: AI Deck V1.1 与扬声器
    :align: center
    :width: 70%

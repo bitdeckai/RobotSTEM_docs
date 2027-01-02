@@ -1,7 +1,7 @@
 RobotSTEM 机器与设备目录
 ========================
 
-.. figure:: _static/connections.gif
+.. figure:: ../_static/machines/crazyflie/connections.gif
    :alt: 多机器设备拓扑示意
    :align: center
    :width: 100%

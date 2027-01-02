@@ -1,7 +1,7 @@
 RobotSTEM 快速开始
 ==================
 
-.. figure:: _static/robotstem-crazyflie-v1.0.0.png
+.. figure:: ../_static/shared/robotstem-crazyflie-v1.0.0.png
    :alt: RobotSTEM 首次使用界面
    :align: center
    :width: 100%
